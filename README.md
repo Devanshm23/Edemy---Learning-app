@@ -37,7 +37,3 @@ This project demonstrates real-world frontend concepts such as routing, authenti
 - **Styling:** Tailwind CSS
 - **Editor:** Quill (Rich Text Editor)
 
----
-
-## 📁 Project Structure
-
