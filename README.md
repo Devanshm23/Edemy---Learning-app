@@ -1,16 +1,43 @@
-# React + Vite
+# 🎓 Edemy – Online Learning Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Edemy is a modern online learning platform built using **React** that allows students to browse, search, and enroll in courses, while educators can create and manage their own courses through a dedicated dashboard.
 
-Currently, two official plugins are available:
+This project demonstrates real-world frontend concepts such as routing, authentication, role-based access, state management, and responsive UI design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🌐 **Live Demo:** https://edemy-learning-app.vercel.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+### 👩‍🎓 Student Features
+- Browse all available courses
+- Search courses using keywords (URL-based search)
+- View detailed course information
+- Enroll in courses
+- Watch enrolled course content
+- Manage enrollments
+- Authentication using Clerk
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 👨‍🏫 Educator Features
+- Become an educator
+- Educator dashboard
+- Add new courses with rich text editor
+- View and manage own courses
+- View students enrolled in courses
+
+---
+
+## 🧱 Tech Stack
+
+- **Frontend:** React (Vite)
+- **Routing:** React Router v6
+- **State Management:** Context API
+- **Authentication:** Clerk
+- **Styling:** Tailwind CSS
+- **Editor:** Quill (Rich Text Editor)
+
+---
+
+## 📁 Project Structure
+
